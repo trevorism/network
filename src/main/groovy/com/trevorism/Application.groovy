@@ -11,7 +11,7 @@ import org.slf4j.LoggerFactory
 @OpenAPIDefinition(
         info = @Info(
                 title = "Network",
-                version = "0.2.0",
+                version = AppVersion.SEMVER,
                 description = "Register Trevorism Networks and Network Nodes",
                 contact = @Contact(url = "https://trevorism.com", name = "Trevor Brooks", email = "tbrooks@trevorism.com")
         )
